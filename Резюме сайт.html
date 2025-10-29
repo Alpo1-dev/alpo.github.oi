@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Трегубов Ярослав Антонович</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        
+        h3 {
+            color: #34495e;
+            margin-bottom: 5px;
+        }
+        
+        .education, .experience {
+            margin-bottom: 20px;
+        }
+        
+        .date {
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .skill-category {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .motivation {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #2ecc71;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #7f8c8d;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Трегубов Ярослав Антонович</h1>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Тел.:</strong> +7 (983) 227 65 13
+                </div>
+                <div class="contact-item">
+                    <strong>E-mail:</strong> tya11042004@mail.ru
+                </div>
+                <div class="contact-item">
+                    <strong>Дата рождения:</strong> 11.04.2004
+                </div>
+            </div>
+        </header>
+        
+        <section>
+            <h2>Цель</h2>
+            <p>Стажировка в направлении продуктового, проектного менеджмента/финансовых продуктов</p>
+        </section>
+        
+        <section>
+            <h2>Образование</h2>
+            <div class="education">
+                <h3>МГТУ им. Н. Э. Баумана, Москва</h3>
+<p>4-й курс, направление «Инженерный бизнес и менеджмент» (бакалавриат)</p>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Опыт работы</h2>
+            <div class="experience">
+                <h3>ООО «InCH Technologies»</h3>
+                <div class="date">2025г.</div>
+                <p>Разработка ПО, прохождение летней практики</p>
+            </div>
+            <div class="experience">
+                <h3>ООО ИТ «Сибинтек»</h3>
+                <div class="date">2024г.</div>
+                <p>Информационная безопасность, прохождение летней практики</p>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Профессиональные навыки</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Программирование</h3>
+                    <ul>
+                        <li>Опыт работы с VB, HTML</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Стратегия</h3>
+                    <ul>
+                        <li>SWOT-анализ</li>
+                        <li>PEST-анализ</li>
+                        <li>Матрица BSG</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Аналитика</h3>
+                    <ul>
+                        <li>Microsoft Excel</li>
+                        <li>Microsoft Project</li>
+                        <li>Сводные таблицы</li>
+                        <li>Продвинутые формулы</li>
+                        <li>Макросы</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Проверка гипотез</h3>
+                    <ul>
+                        <li>CustDev</li>
+                        <li>HARDI</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Маркетинг</h3>
+                    <ul>
+                        <li>Понимание воронок</li>
+                        <li>Удержание</li>
+                        <li>Основные метрики (LTV, ARPU, CAC и др.)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Презентации</h3>
+                    <ul>
+                        <li>PowerPoint</li>
+                        <li>Google Slides</li>
+                        <li>Визуализация данных и идей</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Управление проектами</h3>
+                    <ul>
+                        <li>Основы Agile/Scrum</li>
+                        <li>Waterfall</li>
+                        <li>Инструменты Jira и Trello</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Дополнительно</h3>
+                    <ul>
+                        <li>Математическая статистика</li>
+                        <li>Бухгалтерский учет</li>
+                        <li>Управление качеством</li>
+                        <li>Быстрая адаптация к новым инструментам</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Личные качества</h2>
+            <ul>
+                <li>Коммуникабельность и командная работа</li>
+                <li>Аналитическое мышление и критический подход</li>
+                <li>Ответственность, организованность, умение расставлять приоритеты</li>
+                <li>Гибкость и высокая мотивация к обучению</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>Достижения и участие в конкурсах</h2>
+            <ul>
+                <li>Призёр городских, региональных и федеральных олимпиад по математике (2019–2024 гг.)</li>
+                <li>Участник хакатонов</li>
+                <li>Участник акселерационных программ в университете МГТУ им. Н.Э.Баумана</li>
+<li>Активный член студенческого научного общества МГТУ им. Н. Э. Баумана</li>
+                <li>Готовность и желание к стажировке 2025 г.</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>Интересы и хобби</h2>
+            <ul>
+                <li>Интересы: финтех сервисы, клиентский опыт, продуктовый менеджмент, оптимизация бизнес-процессов</li>
+                <li>Хобби: футбол и баскетбол</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>Мотивация</h2>
+            <div class="motivation">
+                <p>Мне интересно, как выстраиваются процессы в такой динамичной структуре Альфа Банк, но при этом системной и большой компании, как принимаются управленческие решения и как технологии трансформируют бизнес-модели, создаются продукты и обслуживают миллионы клиентов, с высоким качеством сервиса.</p>
+                <p>Особенно меня привлекает область продуктового и проектного менеджмента и клиентского опыта: мне нравится участвовать в создании продуктов, которые действительно решают задачи пользователей и приносят ценность клиентам.</p>
+                <p>Я хотел бы погрузиться в вашу атмосферу открытости, профессионализма, творчества и развития. Для меня важно быть в среде профессионалов, и я уверен, что стажировка поможет мне в будущем стать полноценным и компетентным сотрудником Альфа Банка. Я готов приложить все усилия для этого и внести вклад в работу команды.</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Резюме Трегубова Ярослава Антоновича</p>
+        </footer>
+    </div>
+</body>
+</html>
